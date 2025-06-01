@@ -3,7 +3,7 @@
 Welcome to the **Hebe** documentation! Hebe is an Xcode companion tool that boosts productivity by offering quick keyboard‐driven commands for Git, Xcode, Custom Scripts, CocoaPods and Terminal / Finder integration.
 
 > **Quick Links**
-> - [Getting Started](Getting%20Started)  
+> - [Getting Started](https://github.com/g-giannis/hebe-releases/wiki/%F0%9F%9A%80-Getting-Started)  
 > - [Use Cases](Use%20Cases)  
 > - [Tutorials](Tutorials)  
 > - [Scripts & Examples](Scripts%20&%20Examples)  
