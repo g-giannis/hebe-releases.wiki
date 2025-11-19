@@ -11,6 +11,13 @@
 1. Download the latest Hebe.app from [releases](https://github.com/g-giannis/hebe-releases/releases).  
 2. Move `Hebe.app` into `/Applications`.  
 3. Launch Hebe from Launchpad or Spotlight.
+4. Follow the instructions in the quick guide below
+
+
+https://github.com/user-attachments/assets/10d8a8ad-6318-4443-9a8a-bda20ee34843
+
+
+
 
 > **Note:** The first time you launch Hebe, you’ll need to grant accessibility permissions under **System Preferences → Security & Privacy → Privacy → Accessibility** so Hebe can listen for keyboard shortcuts.
 
